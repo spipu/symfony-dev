@@ -5,6 +5,7 @@
 Dev environment for Spipu Bundles
 
 * [Usage](/doc/usage.md)
+* [Changelog](/CHANGELOG.md)
 
 **Bundles Description**
 
