@@ -14,6 +14,7 @@ The **CoreBundle** is the foundation of the Spipu bundle suite. It provides the 
 - **Assets / AssetInterface** — bundle asset publishing (vendor, URL, or ZIP sources)
 - **Slugger** — URL-safe slug generation (ASCII, lowercase)
 - **Filesystem / FinderFactory** — testable wrappers around Symfony Filesystem and Finder
+- **Entity interfaces and traits** — `EntityInterface`, `TimestampableInterface` / `TimestampableTrait`, `PositionInterface` / `PositionTrait` for Doctrine entities
 - **Environment** — application environment descriptor (`dev` / `preprod` / `prod`)
 
 Full documentation: [README.md](https://github.com/spipu/symfony-bundle-core/blob/master/README.md)

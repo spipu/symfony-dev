@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace App\Service\PersonalData;
 
 use App\Entity\DemoOrderAddress;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 /**
  * The addresses are created with their order: same creation date, same state as the order.

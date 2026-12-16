@@ -10,7 +10,6 @@ The **UiBundle** provides a reusable admin UI framework built on Twig, Bootstrap
 - **Menu** — hierarchical navigation menu with role-based access control
 - **Options** — `OptionsInterface` / `AbstractOptions` for controlled key-label lists used in grids and forms
 - **Twig Extensions** — `renderManager`, `getMenu`, `getTranslations` functions; `label_from_option`, `label_from_option_name` filters
-- **Entity Traits** — `EntityInterface`, `TimestampableTrait` / `TimestampableInterface` for Doctrine entities
 - **Custom Form Types** — `IntegerUnitType` and `NumberUnitType` for inputs with unit suffixes
 
 Full documentation: [README.md](https://github.com/spipu/symfony-bundle-ui/blob/master/README.md)

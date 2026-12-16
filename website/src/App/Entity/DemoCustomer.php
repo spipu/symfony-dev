@@ -16,9 +16,9 @@ namespace App\Entity;
 use DateTimeImmutable;
 use DateTimeInterface;
 use Doctrine\ORM\Mapping as ORM;
-use Spipu\UiBundle\Entity\EntityInterface;
-use Spipu\UiBundle\Entity\TimestampableInterface;
-use Spipu\UiBundle\Entity\TimestampableTrait;
+use Spipu\CoreBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\TimestampableInterface;
+use Spipu\CoreBundle\Entity\TimestampableTrait;
 
 #[ORM\Entity(repositoryClass: 'App\Repository\DemoCustomerRepository')]
 #[ORM\Table(name: "demo_customer")]

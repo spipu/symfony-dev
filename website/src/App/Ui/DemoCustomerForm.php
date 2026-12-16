@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace App\Ui;
 
 use App\Entity\DemoCustomer;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Form\Field;
 use Spipu\UiBundle\Entity\Form\FieldSet;
 use Spipu\UiBundle\Entity\Form\Form;

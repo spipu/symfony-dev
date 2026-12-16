@@ -14,9 +14,9 @@ declare(strict_types=1);
 namespace App\Entity;
 
 use Doctrine\ORM\Mapping as ORM;
-use Spipu\UiBundle\Entity\EntityInterface;
-use Spipu\UiBundle\Entity\TimestampableInterface;
-use Spipu\UiBundle\Entity\TimestampableTrait;
+use Spipu\CoreBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\TimestampableInterface;
+use Spipu\CoreBundle\Entity\TimestampableTrait;
 
 #[ORM\Entity(repositoryClass: 'App\Repository\DemoOrderAddressRepository')]
 #[ORM\Table(name: "demo_order_address")]

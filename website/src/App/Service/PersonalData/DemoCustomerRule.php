@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace App\Service\PersonalData;
 
 use App\Entity\DemoCustomer;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 /**
  * A customer is hidden when MAX(createdAt, lastOrderedAt) is older than the limit.

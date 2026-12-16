@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace App\Service\PersonalData;
 
 use App\Entity\DemoOrder;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 class DemoOrderRule extends AbstractDemoRule
 {
