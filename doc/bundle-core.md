@@ -15,6 +15,7 @@ The **CoreBundle** is the foundation of the Spipu bundle suite. It provides the 
 - **Slugger** — URL-safe slug generation (ASCII, lowercase)
 - **Filesystem / FinderFactory** — testable wrappers around Symfony Filesystem and Finder
 - **Entity interfaces and traits** — `EntityInterface`, `TimestampableInterface` / `TimestampableTrait`, `PositionInterface` / `PositionTrait` for Doctrine entities
+- **EntityDirectUpdater** — save some fields of an existing entity with a direct SQL query, when the entity manager is closed
 - **Environment** — application environment descriptor (`dev` / `preprod` / `prod`)
 
 Full documentation: [README.md](https://github.com/spipu/symfony-bundle-core/blob/master/README.md)
