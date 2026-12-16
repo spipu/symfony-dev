@@ -76,14 +76,14 @@ All repos (main repo + every bundle) share the same branch structure. The same r
 | Branch | Role | PHP | Symfony | Bootstrap | jQuery | FontAwesome |
 |--------|------|-----|---------|-----------|--------|-------------|
 | `master` | Active development — new features and fixes | 8.3 | 7.4 | 5 | 4 | 7 |
-| `sf6` | Active support — bugfixes and security patches only | 8.3 | 6.4 | 4 | 3.7 | 5 |
-| `sf5_php8` | Active support — bugfixes and security patches only | 8.1 | 5.4 | 4 | 3.7 | 5 |
-| `sf5_php7` | Active support — security patches only | 7.4 | 5.4 | 4 | 3.7 | 5 |
+| `sf6` | Active support — security patches only | 8.3 | 6.4 | 4 | 3.7 | 5 |
+| `sf5_php8` | Archived — read-only, kept for historical reference | 8.1 | 5.4 | 4 | 3.7 | 5 |
+| `sf5_php7` | Archived — read-only, kept for historical reference | 7.4 | 5.4 | 4 | 3.7 | 5 |
 | `sf4` | Archived — read-only, kept for historical reference | 7.2 | 4.4 | 4 | 3.6 | 5 |
 
 - **New features:** developed on `master` only (never on `sf6` or older branches)
-- **Bugfixes:** developed on `sf6`, then merged up to `master`. Backport to `sf5_php8` only for indispensable fixes (blocking regression, critical bug affecting an active consumer) — not by default.
-- **Security patches:** backported down the full chain: `master` → `sf6` → `sf5_php8` → `sf5_php7`
+- **Bugfixes:** developed on `master` only. No backport to `sf6` or older branches.
+- **Security patches:** developed on `master`, backported to `sf6` only. Nothing is backported below `sf6`.
 
 ## Dev Environment
 
