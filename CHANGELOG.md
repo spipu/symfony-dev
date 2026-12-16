@@ -22,8 +22,9 @@ The breaking changes are marked as **Breaking**. The ones about constructors onl
 - **Breaking**: new constructor argument `EntityDirectUpdater` in `Logger` (second position, before `$mailer`), `TaskManager` and `ProcessManager` (last position).
 - **Breaking**: a process is marked as failed if one of its steps ignores an error that closed the Doctrine entity manager (failed `flush()`). The next steps are not executed. Before, the process could be marked as finished.
 - **Breaking**: a transaction left open by a failed step is rolled back.
+- **Breaking**: `ProcessManager::execute()` throws an exception, without starting the task, if a database transaction is in progress or if the entity manager is closed.
 - Fixed: when a step fails during a Doctrine `flush()`, the log and the task are saved as failed with the original error, and the alert email is sent. Before, the task stayed in running status, without any message.
-- Fixed: PHP errors (`TypeError`, ...) thrown by a step are handled like exceptions.
+- Fixed: PHP errors (`TypeError`, ...) thrown by a step, or by a listener of `LogFailedEvent`, are handled like exceptions.
 - Fixed: `spipu:process:cron-manager rerun` stops cleanly when a task closed the entity manager, instead of crashing. The remaining tasks are executed by the next run. The command no longer returns an error code in this case.
 - Fixed: error 500 on the page of a task whose process does not exist anymore. The task can be deleted, but not rerun.
 
